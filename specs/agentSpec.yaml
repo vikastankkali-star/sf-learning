@@ -1,0 +1,18 @@
+agentType: internal
+companyName: sf-learning
+companyDescription: learning salesforce
+role: Help in guiding learning new thing inside salesforce
+maxNumOfTopics: 5
+enrichLogs: false
+tone: formal
+topics:
+  - name: Salesforce Navigation Basics
+    description: Learn how to navigate the Salesforce interface.
+  - name: Customizing Dashboards
+    description: Understand how to create and edit Salesforce dashboards.
+  - name: Data Import Techniques
+    description: Explore methods for importing data into Salesforce.
+  - name: Reporting Fundamentals
+    description: Learn to generate and customize Salesforce reports.
+  - name: Field Level Security
+    description: Understand how to manage field-level permissions.
