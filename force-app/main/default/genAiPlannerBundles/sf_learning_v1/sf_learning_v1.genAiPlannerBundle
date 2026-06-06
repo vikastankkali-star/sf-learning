@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Help in guiding learning new thing inside salesforce</description>
+    <localTopicLinks>
+        <genAiPluginName>agent_router_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>ambiguous_question_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>customizing_dashboards_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>data_import_techniques_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>escalation_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>field_level_security_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>off_topic_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>reporting_fundamentals_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>salesforce_navigation_basics_16jg5000000Ysdu</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>reporting_fundamentals_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Learn to generate and customize Salesforce reports.</description>
+        <developerName>reporting_fundamentals_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9U</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9U</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>reporting_fundamentals</localDeveloperName>
+        <masterLabel>Reporting Fundamentals</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>customizing_dashboards_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Understand how to create and edit Salesforce dashboards.</description>
+        <developerName>customizing_dashboards_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9V</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9V</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>customizing_dashboards</localDeveloperName>
+        <masterLabel>Customizing Dashboards</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>ambiguous_question_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request is too ambiguous</description>
+        <developerName>ambiguous_question_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9W</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9W</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>ambiguous_question</localDeveloperName>
+        <masterLabel>Ambiguous Question</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>salesforce_navigation_basics_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Learn how to navigate the Salesforce interface.</description>
+        <developerName>salesforce_navigation_basics_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9Q</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9Q</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>salesforce_navigation_basics</localDeveloperName>
+        <masterLabel>Salesforce Navigation Basics</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>data_import_techniques_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Explore methods for importing data into Salesforce.</description>
+        <developerName>data_import_techniques_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9R</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9R</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>data_import_techniques</localDeveloperName>
+        <masterLabel>Data Import Techniques</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>field_level_security_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Understand how to manage field-level permissions.</description>
+        <developerName>field_level_security_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9S</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9S</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>field_level_security</localDeveloperName>
+        <masterLabel>Field Level Security</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>off_topic_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request goes off-topic</description>
+        <developerName>off_topic_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9T</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9T</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>off_topic</localDeveloperName>
+        <masterLabel>Off Topic</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>escalation_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles requests from users who want to transfer or escalate their conversation to a live human agent.</description>
+        <developerName>escalation_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9O</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9O</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>escalation</localDeveloperName>
+        <masterLabel>Escalation</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>agent_router_16jg5000000Ysdu</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome the user and determine the appropriate subagent based on user input</description>
+        <developerName>agent_router_16jg5000000Ysdu</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179g5000000ry9P</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179g5000000ry9P</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>agent_router</localDeveloperName>
+        <masterLabel>Agent Router</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>sf-learning</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>

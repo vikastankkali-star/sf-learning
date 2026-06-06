@@ -1,0 +1,25 @@
+minimum_cumulusci_version: '4.10.0'
+project:
+    name: sf-learning
+    package:
+        name: sf-learning
+        api_version: '66.0'
+    git:
+        prefix_feature: 'develop'
+    source_format: sfdx
+
+tasks:
+    robot:
+        options:
+            suites: robot/sf-learning/tests
+            options:
+                outputdir: robot/sf-learning/results
+
+    robot_testdoc:
+        options:
+            path: robot/sf-learning/tests
+            output: robot/sf-learning/doc/sf-learning_tests.html
+
+    run_tests:
+        options:
+            required_org_code_coverage_percent: 80
